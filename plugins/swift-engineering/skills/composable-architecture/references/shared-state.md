@@ -4,6 +4,8 @@ Patterns for persistent and shared state in TCA using `@Shared`.
 
 ## @Shared with AppStorage
 
+> **Security:** `.appStorage` (UserDefaults) and `.fileStorage` (plain JSON on disk) are **not encrypted**. Use them only for non-sensitive data such as preferences and cached content. Tokens, passwords, API keys and other credentials belong in the Keychain, accessed through a `@DependencyClient`.
+
 Use `@Shared(.appStorage)` for UserDefaults-backed persistent state:
 
 ```swift

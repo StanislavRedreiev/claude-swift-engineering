@@ -24,13 +24,15 @@ Add the plugin to Claude Code:
 
 ```bash
 # Add marketplace source
-/plugin marketplace add https://github.com/johnrogers/claude-swift-engineering
+/plugin marketplace add https://github.com/StanislavRedreiev/claude-swift-engineering
 
 # Install swift-engineering plugin
 /plugin install swift-engineering
 ```
 
 ### Hooks (Optional)
+
+> ⚠️ **Not recommended by default.** These hooks inject a mandatory instruction into **every** prompt, forcing Claude to evaluate all skills and launch agents even for small requests (extra tokens and usage). If you enable them, **copy** the scripts instead of symlinking, so a plugin update can't silently change what runs on every prompt.
 
 Enable skill/agent evaluation hooks for better workflow discipline:
 

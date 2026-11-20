@@ -7,6 +7,10 @@ description: Use when debugging NavigationStack issues (not responding, unexpect
 
 Systematic debugging workflows for iOS/macOS development. These patterns help identify root causes in minutes rather than hours by following structured diagnostic approaches.
 
+## ⚠️ Destructive Commands — Ask First
+
+Some fixes in the references delete caches, kill processes, quit Xcode, change Xcode defaults or erase simulators (`rm -rf …`, `killall`, `pkill`, `osascript`, `defaults write`, `xcrun simctl erase`). **Never run these yourself.** Explain what the command does and what will be lost, then let the human run it or explicitly approve it first. Prefer the least destructive option (e.g. delete one project's DerivedData folder, not all of them).
+
 ## Reference Loading Guide
 
 **ALWAYS load reference files if there is even a small chance the content may be required.** It's better to have the context than to miss a pattern or make a mistake.

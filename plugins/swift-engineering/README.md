@@ -433,4 +433,4 @@ This plugin is available under the MIT License. See [LICENSE](LICENSE) file for 
 
 ## Feedback
 
-Report issues or suggest features at the [GitHub repository](https://github.com/johnrogers/claude-swift-engineering/issues).
+Report issues or suggest features at the [GitHub repository](https://github.com/StanislavRedreiev/claude-swift-engineering/issues).

@@ -1,5 +1,8 @@
 # Build Issues Diagnostics
 
+> ⚠️ **Destructive commands below.** Do not run them yourself — show them to the human and wait for explicit approval.
+
+
 Systematic debugging for SPM resolution, "No such module", and dependency conflicts. 80% of persistent build failures are dependency resolution issues, not code bugs.
 
 ## Diagnostic Decision Table

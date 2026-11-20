@@ -10,7 +10,7 @@
   "owner": {
     "name": "John Rogers"
   },
-  "repository": "https://github.com/johnrogers/",
+  "repository": "https://github.com/StanislavRedreiev/claude-swift-engineering",
   "license": "MIT",
   "keywords": ["swift", "engineering", "mobile", "ios", "watchos", "software development", "software engineering", "tca"],
   "plugins": [

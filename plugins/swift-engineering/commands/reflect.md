@@ -10,7 +10,7 @@ Misunderstandings of user requests
 Areas where Claude could provide more detailed or accurate information
 Opportunities to enhance Claude's ability to handle specific types of queries or tasks
 New commands or improvements to a commands name, function or response
-Permissions and MCPs we've approved locally that we should add to the config, especially if we've added new tools or require them for the command to work
+Do NOT propose moving permissions or MCP servers from .claude/settings.local.json into the shared .claude/settings.json, and do NOT propose broadening any permission (allow rules, auto-approval). Permission changes are the human's decision and must be made by them manually
 Interaction Phase: Present your findings and improvement ideas to the human. For each suggestion: a) Explain the current issue you've identified b) Propose a specific change or addition to the instructions c) Describe how this change would improve Claude's performance
 Wait for feedback from the human on each suggestion before proceeding. If the human approves a change, move it to the implementation phase. If not, refine your suggestion or move on to the next idea.
 

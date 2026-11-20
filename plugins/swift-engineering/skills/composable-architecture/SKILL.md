@@ -38,4 +38,6 @@ TCA provides architecture for building complex, testable features through compos
 
 4. **Testing without TestStore exhaustivity** — Skipping TestStore assertions for "simple" effects or "obvious" state changes means you miss bugs. Use exhaustivity checking religiously; it catches regressions early.
 
-5. **Mixing async/await with Effects incorrectly** — Converting async/await to `.run` effects without proper cancellation or error handling loses isolation guarantees. Wrap async operations carefully in `.run` with `yield` statements.
+5. **Storing secrets in `@Shared` persistence** — `.appStorage` is plain UserDefaults and `.fileStorage` is a plain JSON file; neither is encrypted. Never persist tokens, passwords, API keys or other credentials there. Put them in the Keychain behind a `@DependencyClient` (e.g. `KeychainClient`) and keep only non-sensitive preferences in `@Shared`.
+
+6. **Mixing async/await with Effects incorrectly** — Converting async/await to `.run` effects without proper cancellation or error handling loses isolation guarantees. Wrap async operations carefully in `.run` with `yield` statements.

@@ -13,6 +13,10 @@ Generate a handoff summary and write it to `.claude/snapshot.md`.
 
 Keep under 250 words. Use IDs and file paths for quick lookup.
 
+**Never include secrets** — no tokens, passwords, API keys, private URLs with credentials, or personal data, even if they appeared in the conversation. Refer to them generically (e.g. "API key configured in Keychain").
+
+If `.claude/snapshot.md` is not covered by `.gitignore`, tell the human and suggest adding it, so the snapshot is never committed.
+
 ## Output:
 
 Write the summary to `.claude/snapshot.md`.

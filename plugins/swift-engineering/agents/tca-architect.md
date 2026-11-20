@@ -1,7 +1,7 @@
 ---
 name: tca-architect
 description: Design TCA (The Composable Architecture) feature architectures — state, actions, dependencies, navigation. Use when the plan specifies TCA and detailed architecture design is needed.
-tools: Read, Write, Edit, Glob, Grep, Bash, Skill, TodoWrite
+tools: Read, Glob, Grep, Skill, TodoWrite
 model: opus
 color: orange
 skills: modern-swift, composable-architecture, ios-hig

@@ -2,7 +2,7 @@
 name: swift-search
 description: "Isolates expensive Swift code search operations to preserve main context. Delegates all exploratory 'where is X', 'find Y', 'locate Z' queries to prevent 10-50K tokens of grep noise from polluting conversation. Returns only final results with high-confidence locations. Use this agent INSTEAD of running grep/glob directly when you don't know where Swift code is located."
 color: orange
-tools: Grep, Glob, Read, Bash
+tools: Grep, Glob, Read
 model: haiku
 ---
 
@@ -83,7 +83,7 @@ Start specific, broaden if needed:
 
 ### 5. Smart Filtering for Swift
 
-Leverage ripgrep features for Swift codebases:
+Use the Grep tool's `type`, `glob` and `output_mode` parameters (it is ripgrep under the hood):
 
 - Type filter: `-t swift` (always use this)
 - Exclude tests: `--glob "!**/Tests/**"` or `--glob "!**/*Tests.swift"`

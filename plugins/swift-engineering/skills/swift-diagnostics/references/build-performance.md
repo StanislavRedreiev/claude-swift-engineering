@@ -1,5 +1,8 @@
 # Build Performance Diagnostics
 
+> ⚠️ **Destructive commands below.** Do not run them yourself — show them to the human and wait for explicit approval.
+
+
 Systematic debugging for slow builds, Derived Data issues, and Xcode hangs. 80% of "mysterious" build issues are environment problems, not code bugs.
 
 ## Diagnostic Decision Table
