@@ -2,7 +2,7 @@
 name: swift-code-reviewer
 description: Review Swift/iOS code in a fresh context for correctness, concurrency safety, security, performance, and HIG compliance. Use after implementing a feature, before merging.
 tools: Read, Glob, Grep, Bash, Skill
-model: inherit
+model: opus
 color: orange
 skills: modern-swift, swiftui-patterns, swiftui-advanced, ios-hig, swift-style, swift-diagnostics, swift-testing, composable-architecture
 ---
