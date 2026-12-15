@@ -1,6 +1,6 @@
 # Swift Engineering Plugin
 
-**Version:** 0.2.1
+**Version:** 0.2.2
 
 > ⚠️ **Experimental** — This plugin is actively developed. Skills and agents may change.
 
@@ -79,7 +79,7 @@ Then ask the main session to implement `docs/plans/settings.md`.
 | Command | Purpose |
 |---------|---------|
 | `/snapshot` | Write a short handoff summary to `.claude/snapshot.md` for a future session |
-| `/restore-snapshot` | Resume from `.claude/snapshot.md`, then delete it |
+| `/restore-snapshot` | Resume from `.claude/snapshot.md`, then ask before deleting it |
 
 ## Scripts
 
@@ -96,7 +96,7 @@ Then ask the main session to implement `docs/plans/settings.md`.
 ## Installation
 
 ```bash
-/plugin marketplace add https://github.com/johnrogers/claude-swift-engineering
+/plugin marketplace add https://github.com/StanislavRedreiev/claude-swift-engineering
 /plugin install swift-engineering
 ```
 

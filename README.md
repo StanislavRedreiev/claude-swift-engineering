@@ -44,7 +44,7 @@ The **swift-engineering** plugin gives Claude Code current knowledge of Swift 6.
 ## Installation
 
 ```bash
-/plugin marketplace add https://github.com/johnrogers/claude-swift-engineering
+/plugin marketplace add https://github.com/StanislavRedreiev/claude-swift-engineering
 /plugin install swift-engineering
 ```
 

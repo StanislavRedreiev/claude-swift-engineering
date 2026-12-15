@@ -1,7 +1,7 @@
 ---
 name: swift-architect
 description: Plan Swift features before implementation — architecture choice (TCA vs vanilla), TCA state/action/dependency design, UI analysis from mockups or descriptions, persistence, file structure, and test strategy. Use when starting a non-trivial Swift feature.
-tools: Read, Write, Edit, Glob, Grep, Bash, Skill, TodoWrite
+tools: Read, Write, Glob, Grep, Skill, TodoWrite
 model: opus
 skills: modern-swift, composable-architecture, sqlite-data, swiftui-patterns, ios-hig, ios-26-platform
 ---
